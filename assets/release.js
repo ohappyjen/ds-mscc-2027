@@ -1,1 +1,1 @@
-window.RELEASED_LESSON = 12;
+window.RELEASED_LESSON = 16;
